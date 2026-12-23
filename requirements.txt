@@ -1,0 +1,12 @@
+torch
+torchvision
+numpy
+scipy
+matplotlib
+scikit-learn
+jupyterlab
+torch-geometric
+transformers
+diffusers
+accelerate
+safetensors
